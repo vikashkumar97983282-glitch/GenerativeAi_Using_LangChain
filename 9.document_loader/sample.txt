@@ -1,0 +1,61 @@
+Artificial Intelligence is changing the way people interact with technology.
+AI systems can understand text, images, audio, and other forms of data.
+Machine learning is one of the most important areas of artificial intelligence.
+Machine learning allows computers to learn patterns from data.
+Deep learning is a branch of machine learning based on neural networks.
+Neural networks are inspired by the structure of the human brain.
+Large language models are designed to understand and generate human language.
+These models can answer questions and summarize large amounts of information.
+They can also translate text between different languages.
+Generative AI can create text, images, audio, video, and computer code.
+LangChain is a framework for developing applications powered by language models.
+LangChain provides tools for connecting language models with external data.
+It can be used to build chatbots and question-answering applications.
+LangChain can also be used to create retrieval augmented generation systems.
+Retrieval augmented generation is commonly called RAG.
+RAG allows a language model to use information from external documents.
+Documents can be loaded from text files, PDFs, websites, and databases.
+LangChain provides different document loaders for different data sources.
+TextLoader is used to load plain text files into a LangChain application.
+After loading a document, the text can be divided into smaller chunks.
+Splitting documents helps language models process large amounts of information.
+A text splitter divides a document into smaller sections.
+RecursiveCharacterTextSplitter is commonly used for document splitting.
+Each document chunk can contain a specific number of characters.
+Chunk overlap helps preserve context between neighboring chunks.
+After splitting, the chunks can be converted into embeddings.
+Embeddings represent text as numerical vectors.
+Similar pieces of text have similar vector representations.
+Vector databases can store and search these embeddings efficiently.
+Chroma is one popular vector database used with LangChain.
+Other vector databases include FAISS, Pinecone, and Weaviate.
+A retriever can search a vector database for relevant information.
+The retrieved information can then be provided to a language model.
+This process helps the model answer questions using custom documents.
+RAG is useful when information is not available in the model's training data.
+It is also useful for building applications around private company documents.
+For example, a company can create a chatbot using internal documentation.
+Employees can ask questions about company policies and procedures.
+The chatbot can retrieve relevant sections from the stored documents.
+The language model can then generate an answer based on those sections.
+LangChain supports chains that connect multiple processing steps.
+A chain can combine document retrieval, prompting, and language generation.
+LangChain also supports agents that can use external tools.
+An agent can decide which tool should be used to complete a task.
+Tools can include search engines, calculators, APIs, and databases.
+LangGraph can be used to build more advanced agent workflows.
+LangGraph represents an application as a graph of states and operations.
+It can manage complex workflows involving multiple steps.
+Memory can allow an application to maintain information across interactions.
+Prompt templates can be used to create consistent instructions for language models.
+A prompt contains instructions and information that guide the model's response.
+Good prompts can improve the quality and reliability of generated answers.
+API keys are commonly used to access hosted language models.
+Environment variables can be used to store API keys securely.
+Developers should avoid writing API keys directly inside source code.
+Python is one of the most popular programming languages for LangChain.
+A typical LangChain project starts by installing the required packages.
+The application can then load documents and split them into chunks.
+The chunks can be embedded and stored in a vector database.
+Finally, a retriever and language model can be combined to answer questions.
+This approach can be used to build powerful AI applications.
